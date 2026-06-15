@@ -69,7 +69,7 @@ function Contact() {
             <input
               type="hidden"
               name="_next"
-              value="http://localhost:5173/contact"
+              value="https://sabgwala.vercel.app/contact"
             />
 
             <input type="text" name="name" placeholder="Name" required />
